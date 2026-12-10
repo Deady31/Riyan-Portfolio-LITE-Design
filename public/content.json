@@ -1,0 +1,200 @@
+{
+  "site": {
+    "name": "Riyan Besseghir",
+    "short": "RIYAN B.",
+    "role": "AI Product Manager",
+    "location": "Toulouse · Paris · Remote",
+    "status": "Ouvert aux opportunités · CDI ou freelance",
+    "links": [
+      { "label": "Portfolio", "url": "https://riyan.world" },
+      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/riyan-besseghir-8514a425b/" },
+      { "label": "GitHub", "url": "https://github.com/Deady31" },
+      { "label": "Email", "url": "mailto:riyan.besseghir@gmail.com" }
+    ]
+  },
+  "nav": [
+    { "label": "Index", "href": "#/" },
+    { "label": "À propos", "href": "#/a-propos" }
+  ],
+  "hero": {
+    "kicker": "AI Product Manager · Product Owner · Builder",
+    "title": ["Je fais", "passer les idées", "en prod."],
+    "sub": "De la discovery au lancement, du Figma au déploiement. Je cadre, je priorise, et quand il faut, je construis."
+  },
+  "marquee": ["Discovery", "User stories", "MVP", "Shipping", "Mesure", "IA appliquée", "Prototypage"],
+  "manifesto": {
+    "label": "Manifeste",
+    "text": "Preuve avant promesse. Un produit se juge en prod, pas en slides : je lance, je mesure, je montre le résultat, puis j'itère."
+  },
+  "projectsLabel": "Projets sélectionnés",
+  "projects": [
+    {
+      "slug": "fooder",
+      "title": "FOODER",
+      "year": "2026",
+      "role": "Fondateur · PM · Front",
+      "tag": "App consumer · Bêta",
+      "color": "#C6FF1A",
+      "cover": "/media/fooder-v2-swipe-mobile.webp",
+      "summary": "On mange où ce soir ? Swipe. Mange. Répète. Mon produit le plus abouti, en bêta ouverte.",
+      "context": "Choisir un resto à plusieurs prend du temps et finit souvent au même endroit. Angle retenu : la décision de groupe comme porte d'entrée, le swipe comme mécanisme de vote.",
+      "did": [
+        "Swipe des restos comme des profils : tampons MIAM / BOF, fiche avec menu et itinéraire, carte, favoris",
+        "Boucle de rétention : Food DNA calculé depuis les likes, XP, niveaux, streaks, trophées, Wrapped, défis entre amis et vote de groupe",
+        "Modèle freemium à 20 swipes par jour, PWA installable",
+        "Direction artistique « Bubbly Maximalism » faite maison"
+      ],
+      "results": [
+        { "value": "Bêta", "label": "ouverte, en route vers le lancement" },
+        { "value": "−26 %", "label": "de poids sur la page /swipe (297 → 219 kB)" }
+      ],
+      "stack": ["Next.js", "Framer Motion", "MapLibre", "Google Places", "PWA"],
+      "shots": [
+        { "src": "/media/fooder-v2-swipe-mobile.webp", "alt": "Deck de swipe de FOODER avec une carte restaurant", "mobile": true },
+        { "src": "/media/fooder-v2-home-mobile.webp", "alt": "Accueil de FOODER : Swipe. Mange. Répète.", "mobile": true },
+        { "src": "/media/fooder-v2-profile-mobile.webp", "alt": "Profil FOODER avec niveaux, streak et cadeaux", "mobile": true }
+      ],
+      "link": { "label": "Ouvrir l'app", "url": "https://fooder-tawny.vercel.app" }
+    },
+    {
+      "slug": "naia-shippingbo",
+      "title": "NAIA",
+      "year": "2025 – 2026",
+      "role": "Product Manager lead · Shippingbo",
+      "tag": "SaaS B2B · IA",
+      "color": "#FFB627",
+      "cover": "/media/shippingbo-intelligence.webp",
+      "summary": "L'assistante IA de Shippingbo Intelligence : stocks, commandes et retours interrogés en langage naturel.",
+      "context": "Shippingbo est un SaaS B2B de logistique e-commerce (OMS, WMS, TMS). Shippingbo Intelligence en est la couche IA : moins chercher, mieux comprendre, agir plus vite. Équipe : 1 designer, 1 dev front, 2 devs back.",
+      "did": [
+        "Seul PM de Naia, de la discovery au lancement, avec 4 grands comptes interviewés",
+        "Assistante conversationnelle sur l'API Claude, connectée en temps réel aux données du compte",
+        "Analyses IA, classes de ventes ABCD et détection des commandes identiques, livrées de bout en bout",
+        "Roadmap conçue puis livrée : import intelligent de documents, compétences réutilisables, NAIA Action",
+        "Intégration de l'API TikTok Shop (partenariat officiel 3P)"
+      ],
+      "results": [
+        { "value": "−56 %", "label": "de tickets support N1 en production" },
+        { "value": "4", "label": "fonctionnalités IA livrées de bout en bout" },
+        { "value": "3", "label": "équipes produit pilotées en parallèle" }
+      ],
+      "stack": ["API Claude", "Figma", "Agile / Scrum"],
+      "shots": [
+        { "src": "/media/shippingbo-intelligence.webp", "alt": "Interface de Shippingbo Intelligence : analyse des commandes générée par IA, avec Naia", "caption": "Visuel © Shippingbo" }
+      ],
+      "link": { "label": "Page officielle", "url": "https://www.shippingbo.com/solutions/shippingbo-intelligence/" }
+    },
+    {
+      "slug": "veillance",
+      "title": "VEILLANCE",
+      "year": "2026",
+      "role": "PM · Front · Site · 3D",
+      "tag": "Hackathon IA santé",
+      "color": "#7A5CFF",
+      "cover": "/media/veillance-chambre.webp",
+      "summary": "Prévenir les chutes à l'hôpital, sans caméra. Conçu en 2 jours au hackathon IA en santé de la Clinique Pasteur.",
+      "context": "Hackathon IA en Santé (La Mêlée × Toulouse Santé Numérique), 3 et 4 décembre 2026 à la Clinique Pasteur. Le défi : mieux communiquer autour du risque de chute, à l'hôpital comme en hospitalisation à domicile. En France, plus de 400 000 chutes graves entraînent une hospitalisation chaque année.",
+      "did": [
+        "PM d'une équipe de 6 (PM, PO, dev, ingénieur IA, 2 data scientists)",
+        "Priorisation des fonctionnalités : un boîtier mural à radar, sans caméra, et son stylet magnétique",
+        "Interface de l'application et site de lancement réalisés en entier",
+        "Boîtier modélisé en 3D pour l'impression, pitch de 7 minutes avec démo en direct"
+      ],
+      "results": [
+        { "value": "2 j", "label": "du brief à la démo devant le jury" },
+        { "value": "60", "label": "participants ; le prix coup de cœur s'est joué entre nous et l'équipe gagnante" }
+      ],
+      "stack": ["Radar", "Front web", "3D", "Impression 3D"],
+      "shots": [
+        { "src": "/media/veillance-chambre.webp", "alt": "Rendu du boîtier mural Veillance fixé dans une chambre d'hôpital, avec son stylet magnétique", "caption": "En chambre : boîtier encastré, stylet chargé par contact magnétique" },
+        { "src": "/media/veillance-anatomie.webp", "alt": "Vue éclatée du boîtier Veillance : coque, écran, radar, carte de calcul, haut-parleurs, micro et plaque murale", "caption": "Anatomie : aucune caméra" },
+        { "src": "/media/veillance-site.webp", "alt": "Page d'accueil du site de lancement de Veillance", "caption": "Le site de lancement" }
+      ],
+      "note": "Preuve de concept réalisée en hackathon : Veillance est un produit fictif, pas un dispositif médical. Il ne pose aucun diagnostic et n'a pas été validé cliniquement.",
+      "link": { "label": "Voir le site Veillance", "url": "https://ais-pre-orxvs7igdczqxezm5lg2tm-425045716594.europe-west2.run.app" }
+    },
+    {
+      "slug": "assistant-bancaire",
+      "title": "ASSISTANT BANCAIRE",
+      "year": "2026",
+      "role": "PM · Pitch · Front",
+      "tag": "Hackathon BPCE",
+      "color": "#FF5A1F",
+      "cover": "/media/hackathon-bpce-ia4impact-scene.webp",
+      "summary": "Un assistant bancaire accessible qui transforme une envie en action, au clavier, au lecteur d'écran ou à la voix.",
+      "context": "Hackathon AI for Impact (La Mêlée Numérique), défi BPCE Solutions informatiques, octobre 2026. Le brief : un assistant de confiance pour guider clients et prospects vers la bonne réponse, la bonne action et le bon relais humain.",
+      "did": [
+        "MVP défini : simulations de crédit dans le chat, aucune action risquée, accessibilité très paramétrable",
+        "Prototype construit avec Claude Code : front, agent sur un SI simulé en lecture seule, voix",
+        "Garde-fous qui masquent IBAN, carte et codes avant tout modèle",
+        "Parcours et démo conçus, puis pitch devant le jury"
+      ],
+      "results": [
+        { "value": "30 h", "label": "pour passer d'un besoin à un produit qui tourne" },
+        { "value": "5", "label": "personnes dans l'équipe, PM et pitcher" }
+      ],
+      "stack": ["FastAPI", "RAG", "Groq", "Accessibilité", "Voix", "Docker"],
+      "shots": [
+        { "src": "/media/bpce-assistant-ouvert.webp", "alt": "L'assistant IA ouvert sur la page « Ouvrir un compte », avec ses parcours guidés", "caption": "Parcours guidés" },
+        { "src": "/media/bpce-assistant-accessibilite.webp", "alt": "Panneau d'accessibilité : taille du texte, couleurs, police, langage simplifié", "caption": "Accessibilité" },
+        { "src": "/media/hackathon-bpce-ia4impact-scene.webp", "alt": "Riyan présente le prototype sur scène au Défi IA4IMPACT de BPCE", "caption": "Pitch devant le jury" }
+      ],
+      "note": "Prototype étudiant non officiel : site et appli reproduits pour la démo, données et clients fictifs, aucune action bancaire réelle.",
+      "link": null
+    },
+    {
+      "slug": "grimoire-gambit",
+      "title": "GRIMOIRE GAMBIT",
+      "year": "2026",
+      "role": "Game design · Dev",
+      "tag": "Jeu · En développement",
+      "color": "#00E0B8",
+      "cover": "/media/godot-grimoire-gambit-jeu.webp",
+      "summary": "Une machine à sous roguelike en pixel art, dans un atelier d'alchimiste.",
+      "context": "Un jeu de casino addictif pour les amateurs du genre, pensé autour d'une boucle courte : tirer, scorer, atteindre le quota, améliorer sa run.",
+      "did": [
+        "Grille 5×3 tirée au levier, motifs qui donnent points et multiplicateur",
+        "Quota à atteindre à chaque manche",
+        "Boutique de reliques, parchemins et élixirs pour construire sa run"
+      ],
+      "results": [
+        { "value": "5×3", "label": "grille tirée au levier" },
+        { "value": "Godot 4", "label": "moteur, en GDScript" }
+      ],
+      "stack": ["Godot 4", "GDScript"],
+      "shots": [
+        { "src": "/media/godot-grimoire-gambit-jeu.webp", "alt": "Écran de jeu de Grimoire Gambit : la machine à sous alchimique après un spin gagnant" },
+        { "src": "/media/godot-grimoire-gambit-boutique.webp", "alt": "L'Atelier alchimique : reliques, parchemin, élixir à acheter" }
+      ],
+      "link": null
+    }
+  ],
+  "skills": {
+    "label": "Ce que je sais faire, preuves à l'appui",
+    "items": [
+      { "title": "Ownership", "text": "Seul PM de Naia, de la discovery au lancement, avec 4 grands comptes interviewés." },
+      { "title": "Mesurer", "text": "−56 % de tickets support N1 en production après le lancement de l'assistante IA." },
+      { "title": "Piloter", "text": "Jusqu'à 3 équipes produit en parallèle chez Shippingbo." },
+      { "title": "Shipper vite", "text": "4 fonctionnalités IA livrées de bout en bout. Un produit de hackathon en 2 jours, un autre en 30 heures." },
+      { "title": "Prototyper", "text": "Je construis mes PoC moi-même avec Claude Code, Next.js et des API. Je parle la langue des devs." }
+    ]
+  },
+  "about": {
+    "title": ["Product", "d'abord,", "builder", "ensuite."],
+    "intro": "Je m'appelle Riyan, je vis à Toulouse. Je viens de la gestion d'entreprise, je suis passé par le produit SaaS B2B et l'IA chez Shippingbo, et je construis mes propres produits sur le côté pour garder les mains dans le code.",
+    "timelineLabel": "Parcours",
+    "timeline": [
+      { "period": "Juil. 2025 – avr. 2026", "role": "Product Manager / Product Owner (stage puis CDD, 10 mois)", "org": "Shippingbo" },
+      { "period": "2023 – 2025", "role": "Master AES, Gestion des entreprises", "org": "Université Toulouse Capitole" }
+    ],
+    "languagesLabel": "Langues",
+    "languages": ["Français · natif", "Anglais · C1", "Espagnol · B2"],
+    "universeLabel": "Univers",
+    "universe": ["JDM", "Midnight Purple", "Persona 5", "Streetwear", "Rétro PS2", "Néon & grain"]
+  },
+  "contact": {
+    "title": ["On", "parle ?"],
+    "text": "Je cherche un poste d'AI Product Manager ou de Product Owner, en CDI ou en freelance.",
+    "cta": { "label": "M'écrire", "url": "mailto:riyan.besseghir@gmail.com" }
+  }
+}
