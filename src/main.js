@@ -9,7 +9,8 @@ import { loadContent, esc } from './content.js'
 import { parseRoute } from './router.js'
 import { home, project, about } from './views.js'
 import { initEffects, hoverChars } from './fx/effects.js'
-import { mountBlob } from './fx/blob.js'
+import { createStage } from './fx/stage.js'
+import { initCursor } from './fx/cursor.js'
 
 gsap.registerPlugin(ScrollTrigger, SplitText)
 history.scrollRestoration = 'manual'
@@ -19,10 +20,13 @@ const app = document.getElementById('app')
 const nav = document.querySelector('.nav')
 const curtain = document.querySelector('.curtain')
 const curtainLabel = curtain.querySelector('.curtain__label')
+const discoBtn = nav.querySelector('[data-disco]')
 
 let content
 let ctx
+let cleanups = []
 let lenis
+let stage
 let busy = false
 let queued = false
 
@@ -33,6 +37,37 @@ function setupLenis() {
   gsap.ticker.add((t) => l.raf(t * 1000))
   gsap.ticker.lagSmoothing(0)
   return l
+}
+
+// The nav slides away when scrolling down and comes back when scrolling up.
+function setupNavHide() {
+  ScrollTrigger.create({
+    start: 0, end: 'max',
+    onUpdate: (s) => nav.classList.toggle('is-hidden', s.direction === 1 && s.scroll() > 140),
+  })
+}
+
+// Disco mode: tiled blob, faster marquees, accent colors cycling through the hue wheel.
+let discoOn = false
+let frame = 0
+const cycleHue = (t) => {
+  if (frame++ % 3) return
+  const root = document.documentElement.style
+  const h = (t * 70) % 360
+  root.setProperty('--acid', `hsl(${h} 100% 58%)`)
+  root.setProperty('--violet', `hsl(${(h + 140) % 360} 90% 64%)`)
+}
+function toggleDisco() {
+  discoOn = !discoOn
+  document.documentElement.classList.toggle('disco', discoOn)
+  discoBtn.setAttribute('aria-pressed', String(discoOn))
+  stage.setDisco(discoOn)
+  if (discoOn) gsap.ticker.add(cycleHue)
+  else {
+    gsap.ticker.remove(cycleHue)
+    document.documentElement.style.removeProperty('--acid')
+    document.documentElement.style.removeProperty('--violet')
+  }
 }
 
 function setupNav() {
@@ -46,6 +81,7 @@ function setupNav() {
     if (!target) return
     lenis ? lenis.scrollTo(target, { duration: 1.6 }) : target.scrollIntoView()
   })
+  discoBtn.addEventListener('click', toggleDisco)
 }
 
 function titleFor(route) {
@@ -60,6 +96,7 @@ function render(route) {
   const title = titleFor(route)
   document.title = route.name === 'home' ? `${content.site.name} · ${content.site.role}` : `${title} · ${content.site.name}`
   nav.dataset.theme = 'dark'
+  nav.classList.remove('is-hidden')
   nav.querySelectorAll('.nav__links a').forEach((a) => {
     const current = parseRoute(a.getAttribute('href')).name === route.name
     current ? a.setAttribute('aria-current', 'page') : a.removeAttribute('aria-current')
@@ -68,12 +105,15 @@ function render(route) {
 
 function mount(introDelay) {
   ctx = gsap.context(() => {
-    const stopEffects = initEffects(app, { reduced, introDelay })
-    const blobEl = app.querySelector('[data-blob]')
-    const stopBlob = blobEl ? mountBlob(blobEl, { reduced }) : null
-    return () => { stopEffects(); stopBlob?.() }
+    cleanups = [initEffects(app, { reduced, introDelay }), stage.bind(app)]
   }, app)
   ScrollTrigger.refresh()
+}
+
+function unmount() {
+  cleanups.forEach((stop) => stop())
+  cleanups = []
+  ctx?.revert()
 }
 
 const curtainIn = (label) => gsap.timeline()
@@ -92,7 +132,7 @@ async function navigate() {
   busy = true
   const route = parseRoute()
   await curtainIn(titleFor(route))
-  ctx?.revert()
+  unmount()
   render(route)
   lenis ? lenis.scrollTo(0, { immediate: true, force: true }) : scrollTo(0, 0)
   mount(0.45)
@@ -111,7 +151,10 @@ async function boot() {
     return
   }
   lenis = setupLenis()
+  stage = createStage({ reduced })
   setupNav()
+  setupNavHide()
+  initCursor()
   render(parseRoute())
   await document.fonts.ready
   gsap.set(curtain, { scaleY: 1 })

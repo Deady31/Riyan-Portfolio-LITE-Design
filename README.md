@@ -12,13 +12,17 @@ Site vitrine 100 % front, direction artistique « Nuit acide ». Démo de mes ca
 
 ## Effets
 
-- Blob 3D qui suit la souris et se déforme au scroll
+- Scène WebGL unique derrière tout le site : shader de fond vivant (bruit déformé, halo qui suit la souris) et blob qui voyage de section en section
+- Blob : fil de fer révélé au survol, filtre posterisé au scroll, couleur d'accent différente par projet
+- Mode disco (bouton ✦ de la nav) : boule à facettes, fond et accents qui cyclent, marquees accélérés
+- Titres qui remplissent la largeur (taille calculée, 2 lignes équilibrées si le titre est long)
 - Transitions de page avec rideau animé
-- Texte révélé ligne par ligne, lettres qui roulent au survol
+- Texte révélé ligne par ligne, mots qui s'allument au scroll, lettres qui roulent au survol, lignes en arc
 - Marquees dont la vitesse et le sens suivent le scroll
 - Section épinglée qui défile à l'horizontale
-- Révélation en ellipse au survol des cartes, avec visuel en duotone
-- Navigation qui prend le thème de la section visible
+- Cartes : visuel au repos, parallaxe, ellipse de couleur et second visuel au survol
+- Chiffres qui comptent, image qui suit le curseur, curseur personnalisé, horloge de Toulouse en direct
+- Navigation qui prend le thème de la section visible et se cache quand on descend
 - `prefers-reduced-motion` respecté, fond de secours sans WebGL
 
 ## Lancer en local
@@ -40,7 +44,9 @@ public/media/         visuels des projets
 src/main.js           démarrage, routes, rideau, Lenis
 src/views.js          gabarits des 3 pages
 src/fx/effects.js     effets GSAP
-src/fx/blob.js        blob Three.js
+src/fx/stage.js       scène WebGL (fond, blob, disco)
+src/fx/fit.js         titres adaptatifs
+src/fx/cursor.js      curseur personnalisé
 src/style.css         tokens et styles
 ```
 

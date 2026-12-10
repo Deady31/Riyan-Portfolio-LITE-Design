@@ -6,25 +6,69 @@
     "location": "Toulouse · Paris · Remote",
     "status": "Ouvert aux opportunités · CDI ou freelance",
     "links": [
-      { "label": "Portfolio", "url": "https://riyan.world" },
-      { "label": "LinkedIn", "url": "https://www.linkedin.com/in/riyan-besseghir-8514a425b/" },
-      { "label": "GitHub", "url": "https://github.com/Deady31" },
-      { "label": "Email", "url": "mailto:riyan.besseghir@gmail.com" }
+      {
+        "label": "Portfolio",
+        "url": "https://riyan.world"
+      },
+      {
+        "label": "LinkedIn",
+        "url": "https://www.linkedin.com/in/riyan-besseghir-8514a425b/"
+      },
+      {
+        "label": "GitHub",
+        "url": "https://github.com/Deady31"
+      },
+      {
+        "label": "Email",
+        "url": "mailto:riyan.besseghir@gmail.com"
+      }
     ]
   },
   "nav": [
-    { "label": "Index", "href": "#/" },
-    { "label": "À propos", "href": "#/a-propos" }
+    {
+      "label": "Index",
+      "href": "#/"
+    },
+    {
+      "label": "À propos",
+      "href": "#/a-propos"
+    }
   ],
   "hero": {
     "kicker": "AI Product Manager · Product Owner · Builder",
-    "title": ["Je fais", "passer les idées", "en prod."],
+    "title": [
+      "Je fais",
+      "passer les idées",
+      "en prod."
+    ],
     "sub": "De la discovery au lancement, du Figma au déploiement. Je cadre, je priorise, et quand il faut, je construis."
   },
-  "marquee": ["Discovery", "User stories", "MVP", "Shipping", "Mesure", "IA appliquée", "Prototypage"],
+  "marquee": [
+    "Discovery",
+    "User stories",
+    "MVP",
+    "Shipping",
+    "Mesure",
+    "IA appliquée",
+    "Prototypage"
+  ],
   "manifesto": {
     "label": "Manifeste",
-    "text": "Preuve avant promesse. Un produit se juge en prod, pas en slides : je lance, je mesure, je montre le résultat, puis j'itère."
+    "text": "Preuve avant promesse. Un produit se juge en prod, pas en slides : je lance, je mesure, je montre le résultat, puis j'itère.",
+    "stats": [
+      {
+        "value": "−56 %",
+        "label": "de tickets support N1 en production"
+      },
+      {
+        "value": "4",
+        "label": "fonctionnalités IA livrées de bout en bout"
+      },
+      {
+        "value": "3",
+        "label": "équipes produit pilotées en parallèle"
+      }
+    ]
   },
   "projectsLabel": "Projets sélectionnés",
   "projects": [
@@ -45,16 +89,43 @@
         "Direction artistique « Bubbly Maximalism » faite maison"
       ],
       "results": [
-        { "value": "Bêta", "label": "ouverte, en route vers le lancement" },
-        { "value": "−26 %", "label": "de poids sur la page /swipe (297 → 219 kB)" }
+        {
+          "value": "Bêta",
+          "label": "ouverte, en route vers le lancement"
+        },
+        {
+          "value": "−26 %",
+          "label": "de poids sur la page /swipe (297 → 219 kB)"
+        }
       ],
-      "stack": ["Next.js", "Framer Motion", "MapLibre", "Google Places", "PWA"],
+      "stack": [
+        "Next.js",
+        "Framer Motion",
+        "MapLibre",
+        "Google Places",
+        "PWA"
+      ],
       "shots": [
-        { "src": "/media/fooder-v2-swipe-mobile.webp", "alt": "Deck de swipe de FOODER avec une carte restaurant", "mobile": true },
-        { "src": "/media/fooder-v2-home-mobile.webp", "alt": "Accueil de FOODER : Swipe. Mange. Répète.", "mobile": true },
-        { "src": "/media/fooder-v2-profile-mobile.webp", "alt": "Profil FOODER avec niveaux, streak et cadeaux", "mobile": true }
+        {
+          "src": "/media/fooder-v2-swipe-mobile.webp",
+          "alt": "Deck de swipe de FOODER avec une carte restaurant",
+          "mobile": true
+        },
+        {
+          "src": "/media/fooder-v2-home-mobile.webp",
+          "alt": "Accueil de FOODER : Swipe. Mange. Répète.",
+          "mobile": true
+        },
+        {
+          "src": "/media/fooder-v2-profile-mobile.webp",
+          "alt": "Profil FOODER avec niveaux, streak et cadeaux",
+          "mobile": true
+        }
       ],
-      "link": { "label": "Ouvrir l'app", "url": "https://fooder-tawny.vercel.app" }
+      "link": {
+        "label": "Ouvrir l'app",
+        "url": "https://fooder-tawny.vercel.app"
+      }
     },
     {
       "slug": "naia-shippingbo",
@@ -74,15 +145,36 @@
         "Intégration de l'API TikTok Shop (partenariat officiel 3P)"
       ],
       "results": [
-        { "value": "−56 %", "label": "de tickets support N1 en production" },
-        { "value": "4", "label": "fonctionnalités IA livrées de bout en bout" },
-        { "value": "3", "label": "équipes produit pilotées en parallèle" }
+        {
+          "value": "−56 %",
+          "label": "de tickets support N1 en production"
+        },
+        {
+          "value": "4",
+          "label": "fonctionnalités IA livrées de bout en bout"
+        },
+        {
+          "value": "3",
+          "label": "équipes produit pilotées en parallèle"
+        }
       ],
-      "stack": ["API Claude", "Figma", "Agile / Scrum"],
+      "stack": [
+        "API Claude",
+        "Figma",
+        "Agile / Scrum"
+      ],
       "shots": [
-        { "src": "/media/shippingbo-intelligence.webp", "alt": "Interface de Shippingbo Intelligence : analyse des commandes générée par IA, avec Naia", "caption": "Visuel © Shippingbo" }
+        {
+          "src": "/media/shippingbo-intelligence.webp",
+          "alt": "Interface de Shippingbo Intelligence : analyse des commandes générée par IA, avec Naia",
+          "caption": "Visuel © Shippingbo"
+        }
       ],
-      "link": { "label": "Page officielle", "url": "https://www.shippingbo.com/solutions/shippingbo-intelligence/" }
+      "link": {
+        "label": "Page officielle",
+        "url": "https://www.shippingbo.com/solutions/shippingbo-intelligence/"
+      },
+      "coverFit": "contain"
     },
     {
       "slug": "veillance",
@@ -101,17 +193,43 @@
         "Boîtier modélisé en 3D pour l'impression, pitch de 7 minutes avec démo en direct"
       ],
       "results": [
-        { "value": "2 j", "label": "du brief à la démo devant le jury" },
-        { "value": "60", "label": "participants ; le prix coup de cœur s'est joué entre nous et l'équipe gagnante" }
+        {
+          "value": "2 j",
+          "label": "du brief à la démo devant le jury"
+        },
+        {
+          "value": "60",
+          "label": "participants ; le prix coup de cœur s'est joué entre nous et l'équipe gagnante"
+        }
       ],
-      "stack": ["Radar", "Front web", "3D", "Impression 3D"],
+      "stack": [
+        "Radar",
+        "Front web",
+        "3D",
+        "Impression 3D"
+      ],
       "shots": [
-        { "src": "/media/veillance-chambre.webp", "alt": "Rendu du boîtier mural Veillance fixé dans une chambre d'hôpital, avec son stylet magnétique", "caption": "En chambre : boîtier encastré, stylet chargé par contact magnétique" },
-        { "src": "/media/veillance-anatomie.webp", "alt": "Vue éclatée du boîtier Veillance : coque, écran, radar, carte de calcul, haut-parleurs, micro et plaque murale", "caption": "Anatomie : aucune caméra" },
-        { "src": "/media/veillance-site.webp", "alt": "Page d'accueil du site de lancement de Veillance", "caption": "Le site de lancement" }
+        {
+          "src": "/media/veillance-chambre.webp",
+          "alt": "Rendu du boîtier mural Veillance fixé dans une chambre d'hôpital, avec son stylet magnétique",
+          "caption": "En chambre : boîtier encastré, stylet chargé par contact magnétique"
+        },
+        {
+          "src": "/media/veillance-anatomie.webp",
+          "alt": "Vue éclatée du boîtier Veillance : coque, écran, radar, carte de calcul, haut-parleurs, micro et plaque murale",
+          "caption": "Anatomie : aucune caméra"
+        },
+        {
+          "src": "/media/veillance-site.webp",
+          "alt": "Page d'accueil du site de lancement de Veillance",
+          "caption": "Le site de lancement"
+        }
       ],
       "note": "Preuve de concept réalisée en hackathon : Veillance est un produit fictif, pas un dispositif médical. Il ne pose aucun diagnostic et n'a pas été validé cliniquement.",
-      "link": { "label": "Voir le site Veillance", "url": "https://ais-pre-orxvs7igdczqxezm5lg2tm-425045716594.europe-west2.run.app" }
+      "link": {
+        "label": "Voir le site Veillance",
+        "url": "https://ais-pre-orxvs7igdczqxezm5lg2tm-425045716594.europe-west2.run.app"
+      }
     },
     {
       "slug": "assistant-bancaire",
@@ -130,14 +248,39 @@
         "Parcours et démo conçus, puis pitch devant le jury"
       ],
       "results": [
-        { "value": "30 h", "label": "pour passer d'un besoin à un produit qui tourne" },
-        { "value": "5", "label": "personnes dans l'équipe, PM et pitcher" }
+        {
+          "value": "30 h",
+          "label": "pour passer d'un besoin à un produit qui tourne"
+        },
+        {
+          "value": "5",
+          "label": "personnes dans l'équipe, PM et pitcher"
+        }
       ],
-      "stack": ["FastAPI", "RAG", "Groq", "Accessibilité", "Voix", "Docker"],
+      "stack": [
+        "FastAPI",
+        "RAG",
+        "Groq",
+        "Accessibilité",
+        "Voix",
+        "Docker"
+      ],
       "shots": [
-        { "src": "/media/bpce-assistant-ouvert.webp", "alt": "L'assistant IA ouvert sur la page « Ouvrir un compte », avec ses parcours guidés", "caption": "Parcours guidés" },
-        { "src": "/media/bpce-assistant-accessibilite.webp", "alt": "Panneau d'accessibilité : taille du texte, couleurs, police, langage simplifié", "caption": "Accessibilité" },
-        { "src": "/media/hackathon-bpce-ia4impact-scene.webp", "alt": "Riyan présente le prototype sur scène au Défi IA4IMPACT de BPCE", "caption": "Pitch devant le jury" }
+        {
+          "src": "/media/bpce-assistant-ouvert.webp",
+          "alt": "L'assistant IA ouvert sur la page « Ouvrir un compte », avec ses parcours guidés",
+          "caption": "Parcours guidés"
+        },
+        {
+          "src": "/media/bpce-assistant-accessibilite.webp",
+          "alt": "Panneau d'accessibilité : taille du texte, couleurs, police, langage simplifié",
+          "caption": "Accessibilité"
+        },
+        {
+          "src": "/media/hackathon-bpce-ia4impact-scene.webp",
+          "alt": "Riyan présente le prototype sur scène au Défi IA4IMPACT de BPCE",
+          "caption": "Pitch devant le jury"
+        }
       ],
       "note": "Prototype étudiant non officiel : site et appli reproduits pour la démo, données et clients fictifs, aucune action bancaire réelle.",
       "link": null
@@ -158,13 +301,28 @@
         "Boutique de reliques, parchemins et élixirs pour construire sa run"
       ],
       "results": [
-        { "value": "5×3", "label": "grille tirée au levier" },
-        { "value": "Godot 4", "label": "moteur, en GDScript" }
+        {
+          "value": "5×3",
+          "label": "grille tirée au levier"
+        },
+        {
+          "value": "Godot 4",
+          "label": "moteur, en GDScript"
+        }
       ],
-      "stack": ["Godot 4", "GDScript"],
+      "stack": [
+        "Godot 4",
+        "GDScript"
+      ],
       "shots": [
-        { "src": "/media/godot-grimoire-gambit-jeu.webp", "alt": "Écran de jeu de Grimoire Gambit : la machine à sous alchimique après un spin gagnant" },
-        { "src": "/media/godot-grimoire-gambit-boutique.webp", "alt": "L'Atelier alchimique : reliques, parchemin, élixir à acheter" }
+        {
+          "src": "/media/godot-grimoire-gambit-jeu.webp",
+          "alt": "Écran de jeu de Grimoire Gambit : la machine à sous alchimique après un spin gagnant"
+        },
+        {
+          "src": "/media/godot-grimoire-gambit-boutique.webp",
+          "alt": "L'Atelier alchimique : reliques, parchemin, élixir à acheter"
+        }
       ],
       "link": null
     }
@@ -172,29 +330,131 @@
   "skills": {
     "label": "Ce que je sais faire, preuves à l'appui",
     "items": [
-      { "title": "Ownership", "text": "Seul PM de Naia, de la discovery au lancement, avec 4 grands comptes interviewés." },
-      { "title": "Mesurer", "text": "−56 % de tickets support N1 en production après le lancement de l'assistante IA." },
-      { "title": "Piloter", "text": "Jusqu'à 3 équipes produit en parallèle chez Shippingbo." },
-      { "title": "Shipper vite", "text": "4 fonctionnalités IA livrées de bout en bout. Un produit de hackathon en 2 jours, un autre en 30 heures." },
-      { "title": "Prototyper", "text": "Je construis mes PoC moi-même avec Claude Code, Next.js et des API. Je parle la langue des devs." }
+      {
+        "title": "Ownership",
+        "text": "Seul PM de Naia, de la discovery au lancement, avec 4 grands comptes interviewés.",
+        "big": "4",
+        "bigLabel": "grands comptes interviewés"
+      },
+      {
+        "title": "Mesurer",
+        "text": "−56 % de tickets support N1 en production après le lancement de l'assistante IA.",
+        "big": "−56 %",
+        "bigLabel": "de tickets support N1"
+      },
+      {
+        "title": "Piloter",
+        "text": "Jusqu'à 3 équipes produit en parallèle chez Shippingbo.",
+        "big": "3",
+        "bigLabel": "équipes produit en parallèle"
+      },
+      {
+        "title": "Shipper vite",
+        "text": "4 fonctionnalités IA livrées de bout en bout. Un produit de hackathon en 2 jours, un autre en 30 heures.",
+        "big": "30 h",
+        "bigLabel": "d'un besoin à un produit qui tourne"
+      },
+      {
+        "title": "Prototyper",
+        "text": "Je construis mes PoC moi-même avec Claude Code, Next.js et des API. Je parle la langue des devs.",
+        "big": "0→1",
+        "bigLabel": "du besoin au prototype qui tourne"
+      }
     ]
   },
   "about": {
-    "title": ["Product", "d'abord,", "builder", "ensuite."],
+    "title": [
+      "Product",
+      "d'abord,",
+      "builder",
+      "ensuite."
+    ],
     "intro": "Je m'appelle Riyan, je vis à Toulouse. Je viens de la gestion d'entreprise, je suis passé par le produit SaaS B2B et l'IA chez Shippingbo, et je construis mes propres produits sur le côté pour garder les mains dans le code.",
     "timelineLabel": "Parcours",
     "timeline": [
-      { "period": "Juil. 2025 – avr. 2026", "role": "Product Manager / Product Owner (stage puis CDD, 10 mois)", "org": "Shippingbo" },
-      { "period": "2023 – 2025", "role": "Master AES, Gestion des entreprises", "org": "Université Toulouse Capitole" }
+      {
+        "period": "Déc. 2026",
+        "role": "PM d'une équipe de 6, hackathon IA en Santé : Veillance",
+        "org": "Clinique Pasteur",
+        "image": "/media/veillance-equipe.webp"
+      },
+      {
+        "period": "Oct. 2026",
+        "role": "PM et pitcher, hackathon AI for Impact : défi BPCE",
+        "org": "La Mêlée Numérique",
+        "image": "/media/hackathon-bpce-ia4impact-scene.webp"
+      },
+      {
+        "period": "Juil. 2025 – avr. 2026",
+        "role": "Product Manager / Product Owner (stage puis CDD, 10 mois)",
+        "org": "Shippingbo",
+        "image": "/media/shippingbo-intelligence.webp"
+      },
+      {
+        "period": "2023 – 2025",
+        "role": "Master AES, Gestion des entreprises",
+        "org": "Université Toulouse Capitole"
+      }
     ],
     "languagesLabel": "Langues",
-    "languages": ["Français · natif", "Anglais · C1", "Espagnol · B2"],
+    "languages": [
+      "Français · natif",
+      "Anglais · C1",
+      "Espagnol · B2"
+    ],
     "universeLabel": "Univers",
-    "universe": ["JDM", "Midnight Purple", "Persona 5", "Streetwear", "Rétro PS2", "Néon & grain"]
+    "universe": [
+      "JDM",
+      "Midnight Purple",
+      "Persona 5",
+      "Streetwear",
+      "Rétro PS2",
+      "Néon & grain"
+    ],
+    "statsLabel": "Chez Shippingbo, en chiffres",
+    "stats": [
+      {
+        "value": "−56 %",
+        "label": "de tickets support N1 en production"
+      },
+      {
+        "value": "4",
+        "label": "fonctionnalités IA livrées"
+      },
+      {
+        "value": "3",
+        "label": "équipes produit en parallèle"
+      },
+      {
+        "value": "10",
+        "label": "mois, de stage à CDD"
+      }
+    ],
+    "seekingLabel": "Ce que je cherche",
+    "seeking": [
+      {
+        "title": "Le poste",
+        "text": "AI Product Manager ou Product Owner, de la discovery à la roadmap."
+      },
+      {
+        "title": "Le cadre",
+        "text": "CDI ou freelance, à Toulouse, à Paris ou en remote."
+      },
+      {
+        "title": "Le terrain",
+        "text": "Des produits IA concrets, SaaS B2B ou consumer, mesurés en production."
+      }
+    ]
   },
   "contact": {
-    "title": ["On", "parle ?"],
+    "title": [
+      "On",
+      "parle ?"
+    ],
     "text": "Je cherche un poste d'AI Product Manager ou de Product Owner, en CDI ou en freelance.",
-    "cta": { "label": "M'écrire", "url": "mailto:riyan.besseghir@gmail.com" }
+    "cta": {
+      "label": "M'écrire",
+      "url": "mailto:riyan.besseghir@gmail.com"
+    }
   }
 }
